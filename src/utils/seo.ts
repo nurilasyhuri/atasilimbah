@@ -1,88 +1,173 @@
 /**
- * SEO helper functions enforcing owner invariants:
+ * SEO helper functions enforcing owner invariants (measured by rendered HTML length):
  * - Title: 55-70 chars, separator " - ", includes brand
  * - Description: 120-155 chars, ends with "."
  */
 
+function htmlLength(str: string): number {
+  let len = 0;
+  for (const ch of str) {
+    if (ch === '&') len += 5; // &amp; or &#38;
+    else if (ch === '"') len += 6; // &quot;
+    else if (ch === '<' || ch === '>') len += 4; // &lt; / &gt;
+    else len += 1;
+  }
+  return len;
+}
+
+function cleanTrailingFragment(str: string): string {
+  let s = str.trim();
+  // Remove an unclosed parenthetical fragment at the end
+  const lastOpen = s.lastIndexOf('(');
+  const lastClose = s.lastIndexOf(')');
+  if (lastOpen > lastClose) {
+    s = s.slice(0, lastOpen).trim();
+  }
+  // Remove dangling trailing punctuation or connector words
+  let prev = '';
+  while (s !== prev) {
+    prev = s;
+    s = s.replace(/[\s,;:–—-]+$/g, '').replace(/\s+&$/g, '').trim();
+    s = s.replace(/\s+(dan|di|ke|dari|untuk|dengan|serta|atau|yang)$/i, '').trim();
+  }
+  return s;
+}
+
+function trimToHtmlLength(str: string, maxHtmlLen: number, minHtmlLen = 20): string {
+  if (htmlLength(str) <= maxHtmlLen) return str;
+
+  // Find longest prefix whose htmlLength <= maxHtmlLen
+  let acc = 0;
+  let cutIdx = 0;
+  for (let i = 0; i < str.length; i++) {
+    const ch = str[i];
+    const chLen = ch === '&' ? 5 : ch === '"' ? 6 : ch === '<' || ch === '>' ? 4 : 1;
+    if (acc + chLen > maxHtmlLen) break;
+    acc += chLen;
+    cutIdx = i + 1;
+  }
+
+  let sliced = str.slice(0, cutIdx);
+  const lastSpace = sliced.lastIndexOf(' ');
+  if (lastSpace > 0 && htmlLength(sliced.slice(0, lastSpace)) >= minHtmlLen) {
+    sliced = sliced.slice(0, lastSpace);
+  }
+  const cleaned = cleanTrailingFragment(sliced);
+  return htmlLength(cleaned) >= minHtmlLen ? cleaned : sliced.trim();
+}
+
 export function formatTitle(title: string, defaultPadding = 'Teruji'): string {
   const brand = 'AtasiLimbah';
   const brandSuffix = ` - ${brand}`;
-  let cleanTitle = title.replace(/[|—]/g, '-').trim();
+  let cleanTitle = title.replace(/[|—]/g, '-').replace(/\s+/g, ' ').trim();
 
-  // If already ends with brand
-  if (cleanTitle.endsWith(brandSuffix)) {
-    if (cleanTitle.length >= 55 && cleanTitle.length <= 70) {
+  // Strip existing brand suffix (case-insensitive)
+  const brandRegex = /\s*-\s*atasilimbah$/i;
+  if (brandRegex.test(cleanTitle)) {
+    if (htmlLength(cleanTitle) >= 55 && htmlLength(cleanTitle) <= 70) {
       return cleanTitle;
     }
-    cleanTitle = cleanTitle.slice(0, -brandSuffix.length).trim();
+    cleanTitle = cleanTitle.replace(brandRegex, '').trim();
   }
 
-  // Target base length: 70 - 14 = 56 chars max
-  const maxBase = 70 - brandSuffix.length;
+  const maxBaseHtml = 70 - htmlLength(brandSuffix);
   let base = cleanTitle;
 
-  if (base.length > maxBase) {
-    base = base.slice(0, maxBase);
-    const lastSpace = base.lastIndexOf(' ');
-    if (lastSpace > 30) {
-      base = base.slice(0, lastSpace).trim();
-    }
+  if (htmlLength(base) > maxBaseHtml) {
+    base = base.replace(/\s+&\s+/g, ' dan ');
+  }
+  if (htmlLength(base) > maxBaseHtml) {
+    base = trimToHtmlLength(base, maxBaseHtml, 25);
   }
 
   let candidate = `${base}${brandSuffix}`;
 
-  // If candidate is still under 55 chars, pad before the brand suffix
-  if (candidate.length < 55) {
-    const needed = 55 - candidate.length;
-    const padding = defaultPadding.slice(0, needed + 10);
-    const paddedBase = `${base} ${padding}`.trim();
-    if (paddedBase.length <= maxBase) {
-      candidate = `${paddedBase}${brandSuffix}`;
-    } else {
-      // Direct clamp to fit between 55 and 70
-      candidate = `${base} Standar Teknis${brandSuffix}`;
+  const paddings = [
+    defaultPadding,
+    'Standar Teknis',
+    'Industri',
+    'Spesifikasi Teknis',
+    'Pengolahan Limbah',
+    'Spesifikasi Pengolahan',
+  ];
+
+  if (htmlLength(candidate) < 55) {
+    for (const pad of paddings) {
+      const padded = `${base} ${pad}`.trim();
+      const next = `${padded}${brandSuffix}`;
+      if (htmlLength(next) >= 55 && htmlLength(next) <= 70) {
+        candidate = next;
+        break;
+      }
     }
   }
 
-  // Ensure it never exceeds 70
-  if (candidate.length > 70) {
-    const trimmedBase = base.slice(0, 70 - brandSuffix.length);
-    candidate = `${trimmedBase.trim()}${brandSuffix}`;
+  // Final safety clamp if still short or over
+  if (htmlLength(candidate) < 55) {
+    const padded = `${base} Solusi Pengolahan Limbah Industri`;
+    candidate = `${trimToHtmlLength(padded, maxBaseHtml, 41)}${brandSuffix}`;
   }
-
-  // Safety fallback if still under 55
-  if (candidate.length < 55) {
-    candidate = `${base} Spesifikasi Pengolahan${brandSuffix}`;
-    if (candidate.length > 70) {
-      candidate = `${base} Pengolahan${brandSuffix}`;
-    }
+  if (htmlLength(candidate) > 70) {
+    candidate = `${trimToHtmlLength(base, maxBaseHtml, 41)}${brandSuffix}`;
   }
 
   return candidate;
 }
 
-export function formatDescription(desc: string, defaultSuffix = 'Konsultasi kapasitas, spesifikasi teknis, dan penawaran resmi pabrik.'): string {
-  let clean = desc.trim();
+export function formatDescription(
+  desc: string,
+  defaultSuffix = 'Konsultasi kapasitas, spesifikasi teknis, dan penawaran resmi pabrik.'
+): string {
+  let clean = desc.replace(/\s+/g, ' ').trim();
   if (!clean.endsWith('.')) {
     clean += '.';
   }
 
-  if (clean.length < 120) {
-    const withoutDot = clean.slice(0, -1);
+  if (htmlLength(clean) > 155) {
+    // Prefer replacing " & " with " dan " first to save HTML entity characters
+    clean = clean.replace(/\s+&\s+/g, ' dan ');
+  }
+
+  if (htmlLength(clean) < 120) {
+    const withoutDot = clean.replace(/\.+$/, '').trim();
     clean = `${withoutDot}. ${defaultSuffix}`;
   }
 
-  if (clean.length > 155) {
-    clean = clean.slice(0, 154);
-    const lastPeriod = clean.lastIndexOf('.');
-    if (lastPeriod >= 120) {
-      clean = clean.slice(0, lastPeriod + 1);
+  if (htmlLength(clean) > 155) {
+    // Try fitting at a sentence boundary first
+    const body = trimToHtmlLength(clean, 154, 80);
+    const lastPeriod = body.lastIndexOf('.');
+    if (lastPeriod >= 0 && htmlLength(body.slice(0, lastPeriod + 1)) >= 120) {
+      clean = body.slice(0, lastPeriod + 1).trim();
     } else {
-      const lastSpace = clean.lastIndexOf(' ');
-      if (lastSpace >= 120) {
-        clean = clean.slice(0, lastSpace) + '.';
+      const cleanedBody = cleanTrailingFragment(body.replace(/\.+$/, ''));
+      if (htmlLength(cleanedBody) + 1 >= 120 && htmlLength(cleanedBody) + 1 <= 155) {
+        clean = `${cleanedBody}.`;
+      } else if (htmlLength(cleanedBody) + 1 < 120) {
+        const shortSuffixes = [
+          defaultSuffix,
+          'Konsultasi kapasitas dan penawaran resmi pabrik.',
+          'Konsultasi spesifikasi teknis dan penawaran pabrik.',
+          'Konsultasi spesifikasi teknis pabrik.',
+          'Konsultasi teknis pabrik.',
+        ];
+        let matched = '';
+        for (const sfx of shortSuffixes) {
+          const candidate = `${cleanedBody}. ${sfx}`;
+          if (htmlLength(candidate) >= 120 && htmlLength(candidate) <= 155) {
+            matched = candidate;
+            break;
+          }
+        }
+        if (matched) {
+          clean = matched;
+        } else {
+          const extra = `${cleanedBody}. ${defaultSuffix}`;
+          const fitted = cleanTrailingFragment(trimToHtmlLength(extra, 154, 119).replace(/\.+$/, ''));
+          clean = `${fitted}.`;
+        }
       } else {
-        clean = clean.slice(0, 154) + '.';
+        clean = `${trimToHtmlLength(cleanedBody, 154, 119)}.`;
       }
     }
   }
