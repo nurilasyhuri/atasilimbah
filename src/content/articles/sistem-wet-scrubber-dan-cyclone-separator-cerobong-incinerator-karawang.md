@@ -3,7 +3,7 @@ title: 'Sistem Pengendalian Emisi Wet Scrubber & Cyclone Cerobong Incinerator di
 description: 'Jasa pengadaan dan instalasi wet scrubber cyclone cerobong incinerator di Karawang, Jawa Barat (Kawasan Industri KIIC, Suryacipta & Bukit Indah). Spesialis penanganan destruksi limbah B3 padat pabrik perakitan dan sisa potongan material produksi dengan standar emisi KLHK berizin resmi.'
 publishDate: '2026-12-04'
 category: 'Pengendalian Emisi'
-tags: ['incinerator karawang', 'wet scrubber cyclone cerobong incinerator', 'wet scrubber incinerator', 'cyclone separator abu', 'pengendali emisi gas buang', 'baku mutu emisi klhk', 'nozzle spray asam basa']
+tags: ['incinerator karawang', 'wet scrubber cyclone cerobong incinerator', 'wet scrubber incinerator', 'cyclone separator abu', 'pengendali emisi gas buang', 'baku mutu emisi klhk', 'nozzle spray asam basa', 'jual incinerator limbah medis b3', 'jasa pembuatan incinerator rumah sakit', 'harga mesin incinerator medis', 'pabrik incinerator berizin klhk']
 author: 'Tim Teknis AtasiLimbah'
 heroImage: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80'
 readingTime: '6 menit'
@@ -124,3 +124,22 @@ Tuntaskan permasalahan sampah dan limbah padat di fasilitas Anda di kawasan **Ka
 ]
 }
 ```
+
+<!-- buying-kw-v1 -->
+---
+
+## Jual Incinerator Limbah Medis B3, Jasa Pembuatan & Pendampingan Teknis
+
+Mencari **pabrik mesin incinerator limbah medis B3** atau **jasa pembuatan incinerator rumah sakit** berstandar emisi KLHK? **AtasiLimbah** menghadirkan unit incinerator dual-chamber suhu tinggi lengkap dengan wet scrubber untuk keamanan operasional fasilitas kesehatan.
+
+- **Jual & Fabrikasi Incinerator Medis Dual-Chamber**: Suhu ruang bakar sekunder tinggi untuk pemusnahan tuntas limbah infeksius.
+- **Dilengkapi Wet Scrubber & Panel Kontrol Otomatis**: Menekan emisi partikulat dan memudahkan pengawasan suhu pembakaran.
+- **Pengadaan Resmi B2B & Instansi**: Mendukung kebutuhan rumah sakit, puskesmas, klinik, dan laboratorium di seluruh Indonesia.
+
+### Pertanyaan Umum Seputar Layanan & Harga
+
+**Berapa harga mesin incinerator limbah medis B3 kapasitas rumah sakit?**
+Harga incinerator medis bergantung pada kapasitas pembakaran (kg/jam), sistem burner solar/gas, dan kelengkapan wet scrubber. Kami siap mengirimkan brosur teknis dan penawaran resmi.
+
+**Apakah AtasiLimbah menyediakan jasa instalasi dan uji coba di lokasi?**
+Ya, pengadaan unit mencakup pengiriman, instalasi cerobong, uji coba pembakaran (commissioning), dan pelatihan operator.

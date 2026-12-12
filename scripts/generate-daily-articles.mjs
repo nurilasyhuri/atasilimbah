@@ -2,6 +2,124 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+// --- Buying Keyword Enrichment (auto-injected) ---
+const __BUYING_KW_MARKER = '<!-- buying-kw-v1 -->';
+const __BUYING_KW_RULES = [
+  {
+    "pattern": "biochar|carbonizer|pirolisis|arang",
+    "tags": [
+      "jasa pembuatan mesin biochar",
+      "jual mesin carbonizer pirolisis",
+      "harga mesin pembuat biochar",
+      "pabrik mesin pengolah biomassa"
+    ],
+    "h2": "Jual, Jasa Pembuatan & Harga Mesin Carbonizer Biochar",
+    "intro": "Membutuhkan **jasa pembuatan mesin carbonizer biochar** atau **jual mesin pirolisis biomassa** minim asap? **AtasiLimbah** memproduksi mesin carbonizer kapasitas custom untuk pengolahan sekam padi, cangkang sawit, dan limbah organik menjadi biochar bernilai jual tinggi.",
+    "bullets": [
+      "**Jasa Pembuatan & Fabrikasi Mesin Carbonizer Custom**: Kapasitas disesuaikan dengan volume harian limbah biomassa Anda.",
+      "**Teknologi Pirolisis Rendah Emisi**: Memaksimalkan rendemen karbon aktif sekaligus menjaga lingkungan bebas asap pekat.",
+      "**Harga Pabrik & Dukungan Commissioning**: Termasuk pelatihan operator lapangan dan garansi mekanikal resmi."
+    ],
+    "faqQ1": "Berapa harga mesin carbonizer biochar dan berapa lama waktu pembuatannya?",
+    "faqA1": "Harga mesin biochar ditentukan oleh kapasitas per batch, ketebalan material baja tahan panas, dan sistem kondensor asap. Hubungi AtasiLimbah untuk spesifikasi dan penawaran harga pabrik.",
+    "faqQ2": "Apakah mesin biochar bisa disesuaikan dengan jenis limbah biomassa tertentu?",
+    "faqA2": "Ya, kami merancang ruang bakar khusus untuk sekam, serbuk kayu, tempurung kelapa, tandan kosong sawit, hingga sampah organik terpilah."
+  },
+  {
+    "pattern": "medis|b3|rumah sakit|klinik|infeksius",
+    "tags": [
+      "jual incinerator limbah medis b3",
+      "jasa pembuatan incinerator rumah sakit",
+      "harga mesin incinerator medis",
+      "pabrik incinerator berizin klhk"
+    ],
+    "h2": "Jual Incinerator Limbah Medis B3, Jasa Pembuatan & Pendampingan Teknis",
+    "intro": "Mencari **pabrik mesin incinerator limbah medis B3** atau **jasa pembuatan incinerator rumah sakit** berstandar emisi KLHK? **AtasiLimbah** menghadirkan unit incinerator dual-chamber suhu tinggi lengkap dengan wet scrubber untuk keamanan operasional fasilitas kesehatan.",
+    "bullets": [
+      "**Jual & Fabrikasi Incinerator Medis Dual-Chamber**: Suhu ruang bakar sekunder tinggi untuk pemusnahan tuntas limbah infeksius.",
+      "**Dilengkapi Wet Scrubber & Panel Kontrol Otomatis**: Menekan emisi partikulat dan memudahkan pengawasan suhu pembakaran.",
+      "**Pengadaan Resmi B2B & Instansi**: Mendukung kebutuhan rumah sakit, puskesmas, klinik, dan laboratorium di seluruh Indonesia."
+    ],
+    "faqQ1": "Berapa harga mesin incinerator limbah medis B3 kapasitas rumah sakit?",
+    "faqA1": "Harga incinerator medis bergantung pada kapasitas pembakaran (kg/jam), sistem burner solar/gas, dan kelengkapan wet scrubber. Kami siap mengirimkan brosur teknis dan penawaran resmi.",
+    "faqQ2": "Apakah AtasiLimbah menyediakan jasa instalasi dan uji coba di lokasi?",
+    "faqA2": "Ya, pengadaan unit mencakup pengiriman, instalasi cerobong, uji coba pembakaran (commissioning), dan pelatihan operator."
+  },
+  {
+    "pattern": ".*",
+    "tags": [
+      "jasa pembuatan mesin incinerator",
+      "jual incinerator sampah tanpa asap",
+      "harga mesin pembakar sampah",
+      "pabrik mesin incinerator indonesia"
+    ],
+    "h2": "Jasa Pembuatan, Jual & Harga Mesin Incinerator Sampah Tanpa Asap",
+    "intro": "Sedang mencari **jasa pembuatan mesin incinerator sampah**, **jual mesin pembakar sampah tanpa asap**, atau **pabrik incinerator kapasitas industri**? **AtasiLimbah** melayani fabrikasi custom, pengiriman, dan instalasi mesin incinerator untuk TPS3R, pabrik, hotel, resort, hingga kawasan tambang.",
+    "bullets": [
+      "**Jasa Pembuatan Incinerator Kapasitas 50 kg – 10 Ton/Hari**: Material pelat tebal & bata tahan api (castable refractory) awet bertahun-tahun.",
+      "**Opsi Non-BBM maupun Burner Dual-Chamber**: Efisiensi operasional tinggi dengan sistem penyaring asap ramah lingkungan.",
+      "**Harga Pabrik Langsung & Garansi Resmi**: Melayani pengadaan swasta, BUMDes, TPS3R, dan proyek pemerintah se-Indonesia."
+    ],
+    "faqQ1": "Berapa harga mesin incinerator sampah tanpa asap?",
+    "faqA1": "Harga mesin incinerator bervariasi sesuai kapasitas olah harian, jenis sampah (kering/basah), dan sistem pengendali emisi. Konsultasikan volume sampah lokasi Anda untuk rekomendasi kapasitas dan RAB terbaik.",
+    "faqQ2": "Apakah AtasiLimbah melayani pengiriman dan instalasi incinerator ke luar Pulau Jawa?",
+    "faqA2": "Ya, kami rutin mengirim dan memasang mesin incinerator ke Sumatera, Kalimantan, Sulawesi, Bali, NTB/NTT, hingga Papua."
+  }
+];
+
+function __enrichBuyingKeywordsMd(raw, slug) {
+  if (!raw || raw.includes(__BUYING_KW_MARKER)) return raw;
+  const fmMatch = raw.match(/^---\r?\n([\s\S]*?)\r?\n---/);
+  if (!fmMatch) return raw;
+  let fm = fmMatch[1];
+  const body = raw.slice(fmMatch[0].length);
+  const combined = `${slug} ${fm}`;
+  const rule = __BUYING_KW_RULES.find((r) => new RegExp(r.pattern, 'i').test(combined)) || __BUYING_KW_RULES[__BUYING_KW_RULES.length - 1];
+
+  const inlineMatch = fm.match(/^(tags:\s*)\[(.*?)\](\s*)$/m);
+  if (inlineMatch) {
+    const prefix = inlineMatch[1];
+    const inner = inlineMatch[2];
+    const quoteChar = inner.includes('"') ? '"' : "'";
+    const existing = [];
+    const itemRegex = /["']([^"']+)["']|([^,\s][^,]*)/g;
+    let m;
+    while ((m = itemRegex.exec(inner)) !== null) {
+      const val = (m[1] || m[2] || '').trim();
+      if (val) existing.push(val);
+    }
+    const lowerSet = new Set(existing.map((t) => t.toLowerCase()));
+    const toAdd = rule.tags.filter((t) => !lowerSet.has(t.toLowerCase()));
+    if (toAdd.length > 0) {
+      const merged = [...existing, ...toAdd].map((t) => `${quoteChar}${t.replace(new RegExp(quoteChar, 'g'), '')}${quoteChar}`);
+      fm = fm.replace(inlineMatch[0], `${prefix}[${merged.join(', ')}]${inlineMatch[3]}`);
+    }
+  } else {
+    const blockMatch = fm.match(/^tags:\s*\n((?:[ \t]*-[ \t]+.+\n?)+)/m);
+    if (blockMatch) {
+      const blockLines = blockMatch[1].split('\n').filter((l) => l.trim().startsWith('-'));
+      const existing = blockLines.map((l) => l.replace(/^[ \t]*-[ \t]+/, '').replace(/^["']|["']$/g, '').trim());
+      const lowerSet = new Set(existing.map((t) => t.toLowerCase()));
+      const toAdd = rule.tags.filter((t) => !lowerSet.has(t.toLowerCase()));
+      if (toAdd.length > 0) {
+        const firstLine = blockLines[0] || "  - 'x'";
+        const indentMatch = firstLine.match(/^([ \t]*-[ \t]+)/);
+        const indent = indentMatch ? indentMatch[1] : '  - ';
+        const trimmedVal = firstLine.replace(/^[ \t]*-[ \t]+/, '').trim();
+        const quote = trimmedVal.startsWith("'") ? "'" : trimmedVal.startsWith('"') ? '"' : '';
+        const extraLines = toAdd.map((t) => `${indent}${quote}${t}${quote}`).join('\n');
+        const originalBlock = blockMatch[0].replace(/\n$/, '');
+        const trailingNl = blockMatch[0].endsWith('\n') ? '\n' : '';
+        fm = fm.replace(blockMatch[0], `${originalBlock}\n${extraLines}${trailingNl}`);
+      }
+    }
+  }
+
+  const section = `\n\n${__BUYING_KW_MARKER}\n---\n\n## ${rule.h2}\n\n${rule.intro}\n\n${rule.bullets.map((b) => `- ${b}`).join('\n')}\n\n### Pertanyaan Umum Seputar Layanan & Harga\n\n**${rule.faqQ1}**\n${rule.faqA1}\n\n**${rule.faqQ2}**\n${rule.faqA2}\n`;
+  return `---\n${fm}\n---${body.trimEnd()}${section}`;
+}
+
+
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const projectRoot = path.resolve(__dirname, '..');
@@ -394,7 +512,7 @@ export function generateDailyArticles(count = 1) {
 
   for (const item of toPublish) {
     const filePath = path.join(artikelDir, `${item.slug}.md`);
-    fs.writeFileSync(filePath, item.content, 'utf8');
+    fs.writeFileSync(filePath, __enrichBuyingKeywordsMd(item.content, item.slug), 'utf8');
     console.log(`[ARTICLE-GENERATOR] Published new article: ${filePath}`);
     generatedFiles.push(filePath);
   }
