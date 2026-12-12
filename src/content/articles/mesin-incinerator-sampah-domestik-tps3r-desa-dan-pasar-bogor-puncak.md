@@ -1,5 +1,5 @@
 ---
-title: 'Mesin Incinerator Sampah Domestik TPS-3R Kelurahan & Pasar Tradisional di Bogor & Puncak: Solusi Termal Presisi & Bebas Asap'
+title: 'Jual & Pabrik Mesin Incinerator Sampah Domestik TPS-3R Kelurahan & Pasar Tradisional di Bogor & Puncak: Solusi Termal Presisi & Bebas Asap'
 description: 'Jasa pengadaan dan instalasi incinerator sampah domestik tps3r pasar di Bogor & Puncak, Jawa Barat (Kawasan Wisata Puncak, Ciawi & Sentul). Spesialis penanganan sampah organik restoran, hotel resort pegunungan, dan TPS3R perumahan padat dengan standar emisi KLHK berizin resmi.'
 publishDate: '2026-12-07'
 category: 'Sampah Kering & Basah'

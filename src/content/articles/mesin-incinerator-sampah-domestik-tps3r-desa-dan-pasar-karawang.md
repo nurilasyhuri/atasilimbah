@@ -1,5 +1,5 @@
 ---
-title: 'Mesin Incinerator Sampah Domestik TPS-3R Kelurahan & Pasar Tradisional di Karawang: Solusi Termal Presisi & Bebas Asap'
+title: 'Jual & Pabrik Mesin Incinerator Sampah Domestik TPS-3R Kelurahan & Pasar Tradisional di Karawang: Solusi Termal Presisi & Bebas Asap'
 description: 'Jasa pengadaan dan instalasi incinerator sampah domestik tps3r pasar di Karawang, Jawa Barat (Kawasan Industri KIIC, Suryacipta & Bukit Indah). Spesialis penanganan destruksi limbah B3 padat pabrik perakitan dan sisa potongan material produksi dengan standar emisi KLHK berizin resmi.'
 publishDate: '2026-11-30'
 category: 'Sampah Kering & Basah'

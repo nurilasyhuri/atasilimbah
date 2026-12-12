@@ -1,5 +1,5 @@
 ---
-title: "Apa Itu Mesin Incinerator dan Bagaimana Prinsip Kerjanya?"
+title: "Jual & Pabrik Mesin Incinerator dan Bagaimana Prinsip Kerjanya?"
 description: "Mengenal teknologi pengolahan sampah termal berbasis dua ruang bakar (dual chamber) untuk reduksi volume sampah padat secara higienis dan terkontrol."
 publishDate: "2026-11-01"
 category: "Teknologi Termal"

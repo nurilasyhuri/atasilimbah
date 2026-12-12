@@ -1,5 +1,5 @@
 ---
-title: 'Mesin Carbonizer Biochar Konversi Limbah Biomassa Menjadi Karbon Aktif di Cikarang & Bekasi: Solusi Termal Presisi & Bebas Asap'
+title: 'Jual & Jasa Pembuatan Mesin Carbonizer Biochar Konversi Limbah Biomassa Menjadi Karbon Aktif di Cikarang & Bekasi: Solusi Termal Presisi & Bebas Asap'
 description: 'Jasa pengadaan dan instalasi mesin carbonizer biochar pirolisis biomassa di Cikarang & Bekasi, Jawa Barat (Kawasan Industri Jababeka, EJIP & MM2100). Spesialis penanganan limbah padat manufaktur otomotif, kemasan plastik, dan lumpur IPAL industri kering dengan standar emisi KLHK berizin resmi.'
 publishDate: '2026-11-24'
 category: 'Biochar'

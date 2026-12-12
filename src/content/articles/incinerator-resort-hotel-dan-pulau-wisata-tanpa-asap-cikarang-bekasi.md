@@ -1,5 +1,5 @@
 ---
-title: 'Incinerator Higienis Tanpa Asap untuk Hotel Resort & Pulau Wisata Bahari di Cikarang & Bekasi: Solusi Termal Presisi & Bebas Asap'
+title: 'Jual & Jasa Pembuatan Incinerator Higienis Tanpa Asap untuk Hotel Resort & Pulau Wisata Bahari di Cikarang & Bekasi: Solusi Termal Presisi & Bebas Asap'
 description: 'Jasa pengadaan dan instalasi incinerator hotel resort pulau wisata di Cikarang & Bekasi, Jawa Barat (Kawasan Industri Jababeka, EJIP & MM2100). Spesialis penanganan limbah padat manufaktur otomotif, kemasan plastik, dan lumpur IPAL industri kering dengan standar emisi KLHK berizin resmi.'
 publishDate: '2026-11-27'
 category: 'Sampah Kering & Basah'

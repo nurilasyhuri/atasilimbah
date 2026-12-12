@@ -1,5 +1,5 @@
 ---
-title: 'Sistem Pengendalian Emisi Wet Scrubber & Cyclone Cerobong Incinerator di Jakarta & Kepulauan Seribu: Solusi Termal Presisi & Bebas Asap'
+title: 'Jasa Pembuatan & Instalasi Sistem Pengendalian Emisi Wet Scrubber & Cyclone Cerobong Incinerator di Jakarta & Kepulauan Seribu: Solusi Termal Presisi & Bebas Asap'
 description: 'Jasa pengadaan dan instalasi wet scrubber cyclone cerobong incinerator di Jakarta & Kepulauan Seribu, DKI Jakarta (DKI Jakarta & Gugusan Pulau Resort). Spesialis penanganan limbah medis rumah sakit rujukan tipe-A dan sampah domestik pulau terpencil tanpa TPA dengan standar emisi KLHK berizin resmi.'
 publishDate: '2026-11-19'
 category: 'Pengendalian Emisi'

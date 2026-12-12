@@ -1,5 +1,5 @@
 ---
-title: 'Incinerator Limbah B3 Medis Rumah Sakit & Faskes Dual Chamber Berizin di Bogor & Puncak: Solusi Termal Presisi & Bebas Asap'
+title: 'Jual & Pabrik Incinerator Limbah B3 Medis Rumah Sakit & Faskes Dual Chamber Berizin di Bogor & Puncak: Solusi Termal Presisi & Bebas Asap'
 description: 'Jasa pengadaan dan instalasi incinerator medis limbah b3 rumah sakit di Bogor & Puncak, Jawa Barat (Kawasan Wisata Puncak, Ciawi & Sentul). Spesialis penanganan sampah organik restoran, hotel resort pegunungan, dan TPS3R perumahan padat dengan standar emisi KLHK berizin resmi.'
 publishDate: '2026-12-06'
 category: 'Limbah B3 Medis'

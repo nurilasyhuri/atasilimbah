@@ -1,5 +1,5 @@
 ---
-title: 'Incinerator Industri Pemusnah Residu Kain Tekstil, Plastik & Sludge IPAL di Karawang: Solusi Termal Presisi & Bebas Asap'
+title: 'Jual & Pabrik Incinerator Industri Pemusnah Residu Kain Tekstil, Plastik & Sludge IPAL di Karawang: Solusi Termal Presisi & Bebas Asap'
 description: 'Jasa pengadaan dan instalasi incinerator industri pabrik tekstil kemasan sludge ipal di Karawang, Jawa Barat (Kawasan Industri KIIC, Suryacipta & Bukit Indah). Spesialis penanganan destruksi limbah B3 padat pabrik perakitan dan sisa potongan material produksi dengan standar emisi KLHK berizin resmi.'
 publishDate: '2026-12-05'
 category: 'Limbah B3 Medis'

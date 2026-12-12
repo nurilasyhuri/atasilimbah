@@ -1,5 +1,5 @@
 ---
-title: 'Incinerator Mobile Containerized Portabel untuk Camp Tambang & Sawit di Jakarta & Kepulauan Seribu: Solusi Termal Presisi & Bebas Asap'
+title: 'Jual & Pabrik Incinerator Mobile Containerized Portabel untuk Camp Tambang & Sawit di Jakarta & Kepulauan Seribu: Solusi Termal Presisi & Bebas Asap'
 description: 'Jasa pengadaan dan instalasi incinerator mobile containerized tambang sawit di Jakarta & Kepulauan Seribu, DKI Jakarta (DKI Jakarta & Gugusan Pulau Resort). Spesialis penanganan limbah medis rumah sakit rujukan tipe-A dan sampah domestik pulau terpencil tanpa TPA dengan standar emisi KLHK berizin resmi.'
 publishDate: '2026-11-18'
 category: 'Custom & Mobile'

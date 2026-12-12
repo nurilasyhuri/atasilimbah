@@ -1,5 +1,5 @@
 ---
-title: 'Sistem Pengendalian Emisi Wet Scrubber & Cyclone Cerobong Incinerator di Bogor & Puncak: Solusi Termal Presisi & Bebas Asap'
+title: 'Jasa Pembuatan & Instalasi Sistem Pengendalian Emisi Wet Scrubber & Cyclone Cerobong Incinerator di Bogor & Puncak: Solusi Termal Presisi & Bebas Asap'
 description: 'Jasa pengadaan dan instalasi wet scrubber cyclone cerobong incinerator di Bogor & Puncak, Jawa Barat (Kawasan Wisata Puncak, Ciawi & Sentul). Spesialis penanganan sampah organik restoran, hotel resort pegunungan, dan TPS3R perumahan padat dengan standar emisi KLHK berizin resmi.'
 publishDate: '2026-12-10'
 category: 'Pengendalian Emisi'

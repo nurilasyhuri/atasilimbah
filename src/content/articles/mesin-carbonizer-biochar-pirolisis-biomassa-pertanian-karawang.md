@@ -1,5 +1,5 @@
 ---
-title: 'Mesin Carbonizer Biochar Konversi Limbah Biomassa Menjadi Karbon Aktif di Karawang: Solusi Termal Presisi & Bebas Asap'
+title: 'Jual & Jasa Pembuatan Mesin Carbonizer Biochar Konversi Limbah Biomassa Menjadi Karbon Aktif di Karawang: Solusi Termal Presisi & Bebas Asap'
 description: 'Jasa pengadaan dan instalasi mesin carbonizer biochar pirolisis biomassa di Karawang, Jawa Barat (Kawasan Industri KIIC, Suryacipta & Bukit Indah). Spesialis penanganan destruksi limbah B3 padat pabrik perakitan dan sisa potongan material produksi dengan standar emisi KLHK berizin resmi.'
 publishDate: '2026-12-02'
 category: 'Biochar'

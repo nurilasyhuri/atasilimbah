@@ -1,5 +1,5 @@
 ---
-title: "Perbedaan Sampah Kering dan Basah dalam Pengolahan Termal"
+title: "Jual & Pabrik Sampah Kering dan Basah dalam Pengolahan Termal"
 description: "Mengapa kadar air sampah sangat memengaruhi efisiensi bahan bakar dan kualitas pembakaran mesin incinerator, serta tips penanganan awal di lapangan."
 publishDate: "2026-11-02"
 category: "Operasional Mesin"

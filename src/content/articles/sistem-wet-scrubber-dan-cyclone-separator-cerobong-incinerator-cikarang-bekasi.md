@@ -1,5 +1,5 @@
 ---
-title: 'Sistem Pengendalian Emisi Wet Scrubber & Cyclone Cerobong Incinerator di Cikarang & Bekasi: Solusi Termal Presisi & Bebas Asap'
+title: 'Jual & Jasa Pembuatan Sistem Pengendalian Emisi Wet Scrubber & Cyclone Cerobong Incinerator di Cikarang & Bekasi: Solusi Termal Presisi & Bebas Asap'
 description: 'Jasa pengadaan dan instalasi wet scrubber cyclone cerobong incinerator di Cikarang & Bekasi, Jawa Barat (Kawasan Industri Jababeka, EJIP & MM2100). Spesialis penanganan limbah padat manufaktur otomotif, kemasan plastik, dan lumpur IPAL industri kering dengan standar emisi KLHK berizin resmi.'
 publishDate: '2026-11-26'
 category: 'Pengendalian Emisi'

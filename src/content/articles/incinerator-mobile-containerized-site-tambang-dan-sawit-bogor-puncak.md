@@ -1,5 +1,5 @@
 ---
-title: 'Incinerator Mobile Containerized Portabel untuk Camp Tambang & Sawit di Bogor & Puncak: Solusi Termal Presisi & Bebas Asap'
+title: 'Jual & Pabrik Incinerator Mobile Containerized Portabel untuk Camp Tambang & Sawit di Bogor & Puncak: Solusi Termal Presisi & Bebas Asap'
 description: 'Jasa pengadaan dan instalasi incinerator mobile containerized tambang sawit di Bogor & Puncak, Jawa Barat (Kawasan Wisata Puncak, Ciawi & Sentul). Spesialis penanganan sampah organik restoran, hotel resort pegunungan, dan TPS3R perumahan padat dengan standar emisi KLHK berizin resmi.'
 publishDate: '2026-12-09'
 category: 'Custom & Mobile'

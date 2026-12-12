@@ -1,5 +1,5 @@
 ---
-title: 'Incinerator Higienis Tanpa Asap untuk Hotel Resort & Pulau Wisata Bahari di Jakarta & Kepulauan Seribu: Solusi Termal Presisi & Bebas Asap'
+title: 'Jual & Pabrik Incinerator Higienis Tanpa Asap untuk Hotel Resort & Pulau Wisata Bahari di Jakarta & Kepulauan Seribu: Solusi Termal Presisi & Bebas Asap'
 description: 'Jasa pengadaan dan instalasi incinerator hotel resort pulau wisata di Jakarta & Kepulauan Seribu, DKI Jakarta (DKI Jakarta & Gugusan Pulau Resort). Spesialis penanganan limbah medis rumah sakit rujukan tipe-A dan sampah domestik pulau terpencil tanpa TPA dengan standar emisi KLHK berizin resmi.'
 publishDate: '2026-11-20'
 category: 'Sampah Kering & Basah'

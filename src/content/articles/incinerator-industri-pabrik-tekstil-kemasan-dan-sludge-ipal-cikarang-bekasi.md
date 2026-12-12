@@ -1,5 +1,5 @@
 ---
-title: 'Incinerator Industri Pemusnah Residu Kain Tekstil, Plastik & Sludge IPAL di Cikarang & Bekasi: Solusi Termal Presisi & Bebas Asap'
+title: 'Jual & Jasa Pembuatan Incinerator Industri Pemusnah Residu Kain Tekstil, Plastik & Sludge IPAL di Cikarang & Bekasi: Solusi Termal Presisi & Bebas Asap'
 description: 'Jasa pengadaan dan instalasi incinerator industri pabrik tekstil kemasan sludge ipal di Cikarang & Bekasi, Jawa Barat (Kawasan Industri Jababeka, EJIP & MM2100). Spesialis penanganan limbah padat manufaktur otomotif, kemasan plastik, dan lumpur IPAL industri kering dengan standar emisi KLHK berizin resmi.'
 publishDate: '2026-11-28'
 category: 'Limbah B3 Medis'

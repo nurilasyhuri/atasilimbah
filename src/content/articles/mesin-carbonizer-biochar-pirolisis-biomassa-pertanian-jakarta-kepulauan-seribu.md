@@ -1,5 +1,5 @@
 ---
-title: 'Mesin Carbonizer Biochar Konversi Limbah Biomassa Menjadi Karbon Aktif di Jakarta & Kepulauan Seribu: Solusi Termal Presisi & Bebas Asap'
+title: 'Jual & Jasa Pembuatan Mesin Carbonizer Biochar Konversi Limbah Biomassa Menjadi Karbon Aktif di Jakarta & Kepulauan Seribu: Solusi Termal Presisi & Bebas Asap'
 description: 'Jasa pengadaan dan instalasi mesin carbonizer biochar pirolisis biomassa di Jakarta & Kepulauan Seribu, DKI Jakarta (DKI Jakarta & Gugusan Pulau Resort). Spesialis penanganan limbah medis rumah sakit rujukan tipe-A dan sampah domestik pulau terpencil tanpa TPA dengan standar emisi KLHK berizin resmi.'
 publishDate: '2026-11-17'
 category: 'Biochar'

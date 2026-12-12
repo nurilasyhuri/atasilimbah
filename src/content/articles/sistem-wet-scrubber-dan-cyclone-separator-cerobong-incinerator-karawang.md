@@ -1,5 +1,5 @@
 ---
-title: 'Sistem Pengendalian Emisi Wet Scrubber & Cyclone Cerobong Incinerator di Karawang: Solusi Termal Presisi & Bebas Asap'
+title: 'Jasa Pembuatan & Instalasi Sistem Pengendalian Emisi Wet Scrubber & Cyclone Cerobong Incinerator di Karawang: Solusi Termal Presisi & Bebas Asap'
 description: 'Jasa pengadaan dan instalasi wet scrubber cyclone cerobong incinerator di Karawang, Jawa Barat (Kawasan Industri KIIC, Suryacipta & Bukit Indah). Spesialis penanganan destruksi limbah B3 padat pabrik perakitan dan sisa potongan material produksi dengan standar emisi KLHK berizin resmi.'
 publishDate: '2026-12-04'
 category: 'Pengendalian Emisi'

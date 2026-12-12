@@ -1,5 +1,5 @@
 ---
-title: 'Incinerator Industri Pemusnah Residu Kain Tekstil, Plastik & Sludge IPAL di Jakarta & Kepulauan Seribu: Solusi Termal Presisi & Bebas Asap'
+title: 'Jual & Pabrik Incinerator Industri Pemusnah Residu Kain Tekstil, Plastik & Sludge IPAL di Jakarta & Kepulauan Seribu: Solusi Termal Presisi & Bebas Asap'
 description: 'Jasa pengadaan dan instalasi incinerator industri pabrik tekstil kemasan sludge ipal di Jakarta & Kepulauan Seribu, DKI Jakarta (DKI Jakarta & Gugusan Pulau Resort). Spesialis penanganan limbah medis rumah sakit rujukan tipe-A dan sampah domestik pulau terpencil tanpa TPA dengan standar emisi KLHK berizin resmi.'
 publishDate: '2026-11-21'
 category: 'Limbah B3 Medis'

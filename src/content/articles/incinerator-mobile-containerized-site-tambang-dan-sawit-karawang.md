@@ -1,5 +1,5 @@
 ---
-title: 'Incinerator Mobile Containerized Portabel untuk Camp Tambang & Sawit di Karawang: Solusi Termal Presisi & Bebas Asap'
+title: 'Jual & Pabrik Incinerator Mobile Containerized Portabel untuk Camp Tambang & Sawit di Karawang: Solusi Termal Presisi & Bebas Asap'
 description: 'Jasa pengadaan dan instalasi incinerator mobile containerized tambang sawit di Karawang, Jawa Barat (Kawasan Industri KIIC, Suryacipta & Bukit Indah). Spesialis penanganan destruksi limbah B3 padat pabrik perakitan dan sisa potongan material produksi dengan standar emisi KLHK berizin resmi.'
 publishDate: '2026-12-03'
 category: 'Custom & Mobile'

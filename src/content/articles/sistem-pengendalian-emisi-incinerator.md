@@ -1,5 +1,5 @@
 ---
-title: "Mengenal Sistem Pengendalian Emisi Mesin Incinerator"
+title: "Jasa Pembuatan & Instalasi Sistem Pengendalian Emisi Mesin Incinerator"
 description: "Bagaimana kombinasi cyclone separator, wet scrubber, dan menara pendingin bekerja menangkap partikulat abu dan menetralkan gas buang cerobong."
 publishDate: "2026-11-03"
 category: "Pengendalian Lingkungan"

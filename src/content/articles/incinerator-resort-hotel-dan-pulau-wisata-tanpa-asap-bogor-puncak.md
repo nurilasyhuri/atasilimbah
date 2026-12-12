@@ -1,5 +1,5 @@
 ---
-title: 'Incinerator Higienis Tanpa Asap untuk Hotel Resort & Pulau Wisata Bahari di Bogor & Puncak: Solusi Termal Presisi & Bebas Asap'
+title: 'Jual & Pabrik Incinerator Higienis Tanpa Asap untuk Hotel Resort & Pulau Wisata Bahari di Bogor & Puncak: Solusi Termal Presisi & Bebas Asap'
 description: 'Jasa pengadaan dan instalasi incinerator hotel resort pulau wisata di Bogor & Puncak, Jawa Barat (Kawasan Wisata Puncak, Ciawi & Sentul). Spesialis penanganan sampah organik restoran, hotel resort pegunungan, dan TPS3R perumahan padat dengan standar emisi KLHK berizin resmi.'
 publishDate: '2026-12-11'
 category: 'Sampah Kering & Basah'

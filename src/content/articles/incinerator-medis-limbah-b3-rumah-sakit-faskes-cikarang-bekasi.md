@@ -1,5 +1,5 @@
 ---
-title: 'Incinerator Limbah B3 Medis Rumah Sakit & Faskes Dual Chamber Berizin di Cikarang & Bekasi: Solusi Termal Presisi & Bebas Asap'
+title: 'Jual & Jasa Pembuatan Incinerator Limbah B3 Medis Rumah Sakit & Faskes Dual Chamber Berizin di Cikarang & Bekasi: Solusi Termal Presisi & Bebas Asap'
 description: 'Jasa pengadaan dan instalasi incinerator medis limbah b3 rumah sakit di Cikarang & Bekasi, Jawa Barat (Kawasan Industri Jababeka, EJIP & MM2100). Spesialis penanganan limbah padat manufaktur otomotif, kemasan plastik, dan lumpur IPAL industri kering dengan standar emisi KLHK berizin resmi.'
 publishDate: '2026-11-22'
 category: 'Limbah B3 Medis'

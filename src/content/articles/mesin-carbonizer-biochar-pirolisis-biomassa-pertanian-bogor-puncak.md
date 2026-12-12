@@ -1,5 +1,5 @@
 ---
-title: 'Mesin Carbonizer Biochar Konversi Limbah Biomassa Menjadi Karbon Aktif di Bogor & Puncak: Solusi Termal Presisi & Bebas Asap'
+title: 'Jual & Jasa Pembuatan Mesin Carbonizer Biochar Konversi Limbah Biomassa Menjadi Karbon Aktif di Bogor & Puncak: Solusi Termal Presisi & Bebas Asap'
 description: 'Jasa pengadaan dan instalasi mesin carbonizer biochar pirolisis biomassa di Bogor & Puncak, Jawa Barat (Kawasan Wisata Puncak, Ciawi & Sentul). Spesialis penanganan sampah organik restoran, hotel resort pegunungan, dan TPS3R perumahan padat dengan standar emisi KLHK berizin resmi.'
 publishDate: '2026-12-08'
 category: 'Biochar'
