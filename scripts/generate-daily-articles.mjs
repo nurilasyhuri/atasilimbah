@@ -463,7 +463,7 @@ Tuntaskan permasalahan sampah dan limbah padat di fasilitas Anda di kawasan **${
 
 - **Katalog Produk Incinerator**: [Lihat Spesifikasi Mesin Incinerator](/products/)
 - **Solusi Sektoral**: [Rekomendasi Penanganan Limbah per Sektor](/solutions/)
-- **Konsultasi Teknis WhatsApp**: [Hubungi Tim Engineer AtasiLimbah (0857-4188-3391)](https://wa.me/6285741883391?text=${encodeURIComponent(`Halo AtasiLimbah, saya ingin konsultasi kebutuhan ${archetype.serviceTitle} untuk lokasi di ${loc.name}`)})
+- **Konsultasi Teknis WhatsApp**: [Hubungi Tim Engineer AtasiLimbah (0851-8300-5070)](https://wa.me/6285183005070?text=${encodeURIComponent(`Halo AtasiLimbah, saya ingin konsultasi kebutuhan ${archetype.serviceTitle} untuk lokasi di ${loc.name}`)})
 
 \`\`\`json
 {
