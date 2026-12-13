@@ -1,5 +1,5 @@
 ---
-title: "Solusi Pengolahan Sampah Kawasan Komersial & Usaha"
+title: "Jual Mesin Incinerator & Solusi Sampah Kawasan Komersial"
 sector: "Komersial & Kawasan Usaha"
 description: "Pengolahan sampah mandiri untuk hotel, resor pulau, pasar semi-modern, dan kawasan perumahan terpadu yang membutuhkan efisiensi logistik sampah."
 targetFacilities:

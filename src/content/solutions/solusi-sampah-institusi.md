@@ -1,5 +1,5 @@
 ---
-title: "Solusi Pengolahan Sampah Institusi & Pendidikan"
+title: "Jual Mesin Incinerator & Solusi Sampah Institusi & Pesantren"
 sector: "Institusi & Pendidikan"
 description: "Sistem pengolahan sampah mandiri untuk pondok pesantren, sekolah berasrama, dan kampus dengan volume sampah domestik harian yang konsisten."
 targetFacilities:

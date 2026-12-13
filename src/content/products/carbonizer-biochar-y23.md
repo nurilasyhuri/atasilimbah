@@ -1,5 +1,5 @@
 ---
-title: "Mesin Karbonisasi Biochar Model Y-2.3"
+title: "Jual Mesin Karbonisasi Biochar Model Y-2.3"
 modelCode: "AL-BIO23"
 category: "biochar"
 categoryLabel: "Mesin Karbonisasi & Pirolisis Biochar"

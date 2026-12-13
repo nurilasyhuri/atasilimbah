@@ -6,10 +6,11 @@ import AlurLayanan from '../components/home/AlurLayanan.astro';
 import KatalogProduk from '../components/home/KatalogProduk.astro';
 import DokumentasiProyek from '../components/home/DokumentasiProyek.astro';
 import StandarRegulasi from '../components/home/StandarRegulasi.astro';
+import KeywordClusterHub from '../components/home/KeywordClusterHub.astro';
 import KonsultasiTim from '../components/home/KonsultasiTim.astro';
 
-const pageTitle = 'Produsen Mesin Incinerator Pengolahan Sampah - AtasiLimbah';
-const pageDescription = 'Produsen mesin incinerator dual chamber standar mutu emisi KLHK. Suhu 800°C-1.200°C, cyclone scrubber, kapasitas 200 kg hingga 1 ton per hari.';
+const pageTitle = 'Jual Mesin Incinerator & Pabrik Pengolah Sampah - AtasiLimbah';
+const pageDescription = 'Pabrik & produsen jual mesin incinerator dual chamber standar emisi KLHK. Harga langsung pabrik, suhu 800-1.200°C, kapasitas 200 kg s/d 1 ton/jam.';
 ---
 
 <BaseLayout title={pageTitle} description={pageDescription}>
@@ -50,7 +51,10 @@ const pageDescription = 'Produsen mesin incinerator dual chamber standar mutu em
   <!-- Section 6: Standar Regulasi & Emisi (High-contrast primary dark green section) -->
   <StandarRegulasi />
 
-  <!-- Section 7: Konsultasi Tim Rekayasa (Lead combustion engineer + direct WhatsApp CTA) -->
+  <!-- Section 7: Keyword Cluster Hub, AEO Summary & FAQ -->
+  <KeywordClusterHub />
+
+  <!-- Section 8: Konsultasi Tim Rekayasa (Lead combustion engineer + direct WhatsApp CTA) -->
   <KonsultasiTim />
 
 </BaseLayout>

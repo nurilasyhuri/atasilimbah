@@ -1,8 +1,8 @@
-# AtasiLimbah
+# AtasiLimbah — Pabrik & Jual Mesin Incinerator Tanpa Asap Standar KLHK Indonesia
 
-> Teknologi Tepat untuk Pengolahan Limbah — Produsen Mesin Incinerator Indonesia.
+> Produsen langsung jual mesin incinerator dual chamber standar emisi KLHK (800°C–1.200°C + cyclone wet scrubber), harga langsung pabrik, kapasitas 200 kg/hari s/d 1.000 kg/jam, melayani Jabodetabek, Cikarang, Bekasi, Karawang, Bogor, dan seluruh Indonesia.
 
-AtasiLimbah (PT Atasi Limbah Indonesia) adalah produsen mesin incinerator dan sistem pengolahan sampah termal dual chamber dengan pengendalian emisi untuk institusi, fasilitas komersial, kawasan industri, dan pengolahan limbah biomassa menjadi biochar.
+AtasiLimbah (PT Atasi Limbah Indonesia) memproduksi mesin incinerator pengolahan sampah kering, basah, campuran non-B3, limbah medis B3 rumah sakit, incinerator custom/mobile, dan mesin karbonisasi biochar pirolisis biomassa.
 
 ## Informasi Entitas & Kontak Resmi
 - Nama Usaha: AtasiLimbah
@@ -10,36 +10,44 @@ AtasiLimbah (PT Atasi Limbah Indonesia) adalah produsen mesin incinerator dan si
 - Telepon / WhatsApp: +62 851-8300-5070 (0851-8300-5070)
 - Email: info@atasilimbah.com
 - Website Resmi: https://atasilimbah.com/
+- Area Layanan: Seluruh Indonesia (fokus industri Jabodetabek, Cikarang, Bekasi, Karawang, Bogor, Jawa, luar Jawa)
 - Jam Operasional: Senin - Sabtu, 08.00 - 17.00 WIB
 
-## Halaman Utama & Informasi Perusahaan
-- Beranda: https://atasilimbah.com/
+## Halaman Utama & Pengadaan B2B
+- Beranda & Keyword Cluster Hub: https://atasilimbah.com/
+- Katalog & Harga Mesin Incinerator: https://atasilimbah.com/mesin-incinerator/
+- Permintaan Penawaran Harga (RFQ): https://atasilimbah.com/permintaan-penawaran/
+- Teknologi Dual Chamber & Wet Scrubber: https://atasilimbah.com/teknologi-incinerator/
+- Proses Produksi Workshop: https://atasilimbah.com/proses-produksi/
+- Dokumentasi Proyek: https://atasilimbah.com/proyek/
+- FAQ Harga & Teknis: https://atasilimbah.com/faq/
 - Tentang Kami: https://atasilimbah.com/tentang-kami/
-- Teknologi Incinerator: https://atasilimbah.com/teknologi-incinerator/
-- Proses Produksi: https://atasilimbah.com/proses-produksi/
-- Proyek: https://atasilimbah.com/proyek/
-- FAQ: https://atasilimbah.com/faq/
-- Permintaan Penawaran (RFQ): https://atasilimbah.com/permintaan-penawaran/
 - Kontak: https://atasilimbah.com/kontak/
 
-## Kategori Mesin Incinerator & Karbonisasi
-- Katalog Mesin Incinerator: https://atasilimbah.com/mesin-incinerator/
-- Incinerator Sampah Kering: https://atasilimbah.com/incinerator-sampah-kering/
-- Incinerator Sampah Basah: https://atasilimbah.com/incinerator-sampah-basah/
-- Incinerator Sampah Campuran Non-B3: https://atasilimbah.com/incinerator-sampah-campuran/
-- Incinerator Limbah B3: https://atasilimbah.com/incinerator-limbah-b3/
-- Incinerator Industri: https://atasilimbah.com/incinerator-industri/
-- Custom Incinerator System: https://atasilimbah.com/incinerator-custom/
-- Mesin Karbonisasi Biochar: https://atasilimbah.com/mesin-karbonisasi-biochar/
+## Cluster Kategori Mesin Incinerator & Karbonisasi
+- Jual Incinerator Industri & Pabrik: https://atasilimbah.com/incinerator-industri/
+- Jual Incinerator Limbah Medis & B3: https://atasilimbah.com/incinerator-limbah-b3/
+- Jual Incinerator Sampah Kering: https://atasilimbah.com/incinerator-sampah-kering/
+- Jual Incinerator Sampah Basah: https://atasilimbah.com/incinerator-sampah-basah/
+- Jual Incinerator Sampah Campuran Non-B3 / TPS3R: https://atasilimbah.com/incinerator-sampah-campuran/
+- Jasa Fabrikasi Custom Incinerator System: https://atasilimbah.com/incinerator-custom/
+- Jual Mesin Karbonisasi Biochar (Y23): https://atasilimbah.com/mesin-karbonisasi-biochar/
 
-## Solusi Pengolahan Sampah
+## Solusi Pengolahan Sampah per Sektor
 - Semua Solusi Pengolahan Sampah: https://atasilimbah.com/solusi-pengolahan-sampah/
-- Solusi Sampah Institusi: https://atasilimbah.com/solusi-sampah-institusi/
-- Solusi Sampah Komersial: https://atasilimbah.com/solusi-sampah-komersial/
-- Solusi Sampah Industri: https://atasilimbah.com/solusi-sampah-industri/
+- Solusi Sampah Institusi (RS, Sekolah, Pemda, TPS3R): https://atasilimbah.com/solusi-sampah-institusi/
+- Solusi Sampah Komersial (Hotel, Resort, Mall, Pasar): https://atasilimbah.com/solusi-sampah-komersial/
+- Solusi Sampah Industri & Pabrik: https://atasilimbah.com/solusi-sampah-industri/
 
-## Artikel & Panduan Teknis
-- Daftar Artikel: https://atasilimbah.com/artikel/
-- Cara Kerja Mesin Incinerator: https://atasilimbah.com/artikel/cara-kerja-mesin-incinerator/
+## Cluster Artikel & Panduan Teknis
+- Hub Artikel & Panduan: https://atasilimbah.com/artikel/
+- Cara Kerja Mesin Incinerator Dual Chamber: https://atasilimbah.com/artikel/cara-kerja-mesin-incinerator/
 - Perbedaan Sampah Kering dan Basah: https://atasilimbah.com/artikel/perbedaan-sampah-kering-dan-basah/
 - Sistem Pengendalian Emisi Incinerator: https://atasilimbah.com/artikel/sistem-pengendalian-emisi-incinerator/
+- Incinerator Industri Cikarang, Bekasi, Karawang, Jakarta
+- Incinerator Medis Limbah B3 Rumah Sakit & Faskes
+- Incinerator Sampah Domestik TPS3R, Desa & Pasar
+- Incinerator Resort, Hotel & Pulau Wisata Tanpa Asap
+- Incinerator Mobile Containerized Site Tambang & Sawit
+- Mesin Carbonizer Biochar Pirolisis Biomassa Pertanian
+- Sistem Wet Scrubber & Cyclone Separator Cerobong Incinerator

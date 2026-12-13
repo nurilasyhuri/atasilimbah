@@ -1,5 +1,5 @@
 ---
-title: "Incinerator Kapasitas 500 Kg/Hari (Tipe Basic)"
+title: "Harga Incinerator Kapasitas 500 Kg/Hari (Tipe Basic)"
 modelCode: "AL-500H-B"
 category: "sampah-kering"
 categoryLabel: "Incinerator Kapasitas 500 Kg/Hari (Basic)"

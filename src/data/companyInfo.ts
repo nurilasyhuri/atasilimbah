@@ -17,7 +17,7 @@ export const COMPANY_INFO = {
   legalName: 'PT Atasi Limbah Indonesia',
   tagline: 'Teknologi Tepat untuk Pengolahan Limbah',
   domain: 'https://atasilimbah.com',
-  description: 'Produsen mesin incinerator Indonesia dan sistem pengolahan sampah termal untuk institusi, fasilitas komersial, dan kawasan industri.',
+  description: 'Pabrik & produsen jual mesin incinerator dual chamber standar KLHK untuk institusi, fasilitas komersial, dan kawasan industri seluruh Indonesia.',
   establishedYear: 2018,
   contact: {
     phone: '+6285183005070',

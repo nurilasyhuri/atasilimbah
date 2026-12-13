@@ -1,5 +1,5 @@
 ---
-title: "Solusi Pengolahan Sampah Kawasan Industri & Pabrik"
+title: "Jual Mesin Incinerator & Solusi Sampah Kawasan Industri"
 sector: "Industri & Pabrik"
 description: "Reduksi termal volume sampah padat non-B3 pabrik, residu pengepakan gudang, dan sistem kustom untuk karakteristik limbah manufaktur khusus."
 targetFacilities:

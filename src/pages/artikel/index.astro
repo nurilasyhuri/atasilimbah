@@ -7,8 +7,8 @@ const articles = (await getCollection('articles')).sort(
   (a, b) => new Date(b.data.publishDate).getTime() - new Date(a.data.publishDate).getTime()
 );
 
-const pageTitle = `Artikel & Panduan Teknologi Termal Pengolahan Limbah - ${COMPANY_INFO.name}`;
-const pageDescription = 'Kumpulan artikel teknis, standar baku mutu KLHK, panduan operasional mesin incinerator, pirolisis biochar, dan sistem reduksi sampah terpadu.';
+const pageTitle = `Panduan Harga & Jual Mesin Incinerator - ${COMPANY_INFO.name}`;
+const pageDescription = 'Kumpulan panduan teknis, estimasi harga mesin incinerator, standar emisi KLHK, pirolisis biochar, dan rekomendasi pembelian incinerator pabrik.';
 
 const breadcrumbSchema = {
   '@context': 'https://schema.org',
@@ -44,7 +44,7 @@ const breadcrumbSchema = {
           Knowledge Base & Panduan Rekayasa
         </span>
         <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white mb-4">
-          Artikel & Panduan Pengolahan Limbah
+          Artikel &amp; Panduan Pembelian Mesin Incinerator
         </h1>
         <p class="text-base sm:text-lg text-white/80 leading-relaxed font-light">
           Panduan komprehensif seputar teknologi termal, insenerasi dua ruang bakar (dual chamber), konversi biomassa biochar, kepatuhan baku mutu emisi KLHK, dan efisiensi pengelolaan sampah mandiri.
