@@ -1,5 +1,77 @@
 {
   "framework": "astro",
   "buildCommand": "astro check && astro build",
-  "outputDirectory": "dist"
+  "outputDirectory": "dist",
+  "redirects": [
+    {
+      "source": "/artikel/incinerator-industri-pabrik-tekstil-kemasan-dan-sludge-ipal-:city",
+      "destination": "/artikel/incinerator-industri-pabrik-tekstil-kemasan-dan-sludge-ipal/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/incinerator-industri-pabrik-tekstil-kemasan-dan-sludge-ipal-:city/",
+      "destination": "/artikel/incinerator-industri-pabrik-tekstil-kemasan-dan-sludge-ipal/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/incinerator-medis-limbah-b3-rumah-sakit-faskes-:city",
+      "destination": "/artikel/incinerator-medis-limbah-b3-rumah-sakit-faskes/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/incinerator-medis-limbah-b3-rumah-sakit-faskes-:city/",
+      "destination": "/artikel/incinerator-medis-limbah-b3-rumah-sakit-faskes/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/incinerator-mobile-containerized-site-tambang-dan-sawit-:city",
+      "destination": "/artikel/incinerator-mobile-containerized-site-tambang-dan-sawit/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/incinerator-mobile-containerized-site-tambang-dan-sawit-:city/",
+      "destination": "/artikel/incinerator-mobile-containerized-site-tambang-dan-sawit/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/incinerator-resort-hotel-dan-pulau-wisata-tanpa-asap-:city",
+      "destination": "/artikel/incinerator-resort-hotel-dan-pulau-wisata-tanpa-asap/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/incinerator-resort-hotel-dan-pulau-wisata-tanpa-asap-:city/",
+      "destination": "/artikel/incinerator-resort-hotel-dan-pulau-wisata-tanpa-asap/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/mesin-carbonizer-biochar-pirolisis-biomassa-pertanian-:city",
+      "destination": "/artikel/mesin-carbonizer-biochar-pirolisis-biomassa-pertanian/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/mesin-carbonizer-biochar-pirolisis-biomassa-pertanian-:city/",
+      "destination": "/artikel/mesin-carbonizer-biochar-pirolisis-biomassa-pertanian/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/mesin-incinerator-sampah-domestik-tps3r-desa-dan-pasar-:city",
+      "destination": "/artikel/mesin-incinerator-sampah-domestik-tps3r-desa-dan-pasar/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/mesin-incinerator-sampah-domestik-tps3r-desa-dan-pasar-:city/",
+      "destination": "/artikel/mesin-incinerator-sampah-domestik-tps3r-desa-dan-pasar/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/sistem-wet-scrubber-dan-cyclone-separator-cerobong-incinerator-:city",
+      "destination": "/artikel/sistem-wet-scrubber-dan-cyclone-separator-cerobong-incinerator/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/sistem-wet-scrubber-dan-cyclone-separator-cerobong-incinerator-:city/",
+      "destination": "/artikel/sistem-wet-scrubber-dan-cyclone-separator-cerobong-incinerator/",
+      "permanent": true
+    }
+  ]
 }

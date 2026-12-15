@@ -34,6 +34,7 @@ const articleSchema = {
   description: data.description,
   image: [data.heroImage || `${COMPANY_INFO.domain}/images/articles/technology-cover.webp`],
   datePublished: data.publishDate,
+  dateModified: '2026-12-15',
   author: {
     '@type': 'Organization',
     name: data.author,

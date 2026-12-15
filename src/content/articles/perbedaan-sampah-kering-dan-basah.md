@@ -1,5 +1,5 @@
 ---
-title: "Jual & Pabrik Sampah Kering dan Basah dalam Pengolahan Termal"
+title: "Jual Mesin Incinerator Sampah Kering vs Basah: Kadar Air & Efisiensi BBM"
 description: "Mengapa kadar air sampah sangat memengaruhi efisiensi bahan bakar dan kualitas pembakaran mesin incinerator, serta tips penanganan awal di lapangan."
 publishDate: "2026-11-02"
 category: "Operasional Mesin"
@@ -16,6 +16,16 @@ author: "Tim Teknis AtasiLimbah"
 heroImage: "/images/articles/sampah-kering-basah.webp"
 readingTime: "6 menit"
 ---
+
+## Jawaban Singkat
+
+Perbedaan kadar air (*moisture content*) menentukan tipe mesin incinerator yang paling hemat operasional. Sampah kering (MC <25%, seperti kertas, kardus, kayu, plastik) dapat diolah menggunakan incinerator Non-BBM atau konsumsi burner minimal, sedangkan sampah basah/organik (MC >50%, seperti limbah dapur, pasar, atau sludge) wajib menggunakan ruang bakar dengan *drying room* dan burner dual-chamber agar suhu tetap stabil tanpa asap.
+
+| Karakteristik | Sampah Kering (MC <25%) | Sampah Campuran (MC 25–50%) | Sampah Basah / Organik (MC >50%) |
+| --- | --- | --- | --- |
+| Nilai Kalor | Tinggi (mudah menyala mandiri) | Sedang | Rendah (butuh penguapan air) |
+| Rekomendasi Tipe Unit | Natural Flow / Air Flow Non-BBM | Dual Chamber Semi-Burner | Dual Chamber + Drying Room |
+| Estimasi Konsumsi BBM | Sangat rendah / Non-BBM | Hemat (burner pemicu awal) | Stabil (burner terkontrol) |
 
 ## Pengaruh Kadar Air (*Moisture Content*) pada Pembakaran
 

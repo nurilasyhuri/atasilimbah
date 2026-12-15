@@ -17,6 +17,16 @@ heroImage: "/images/articles/emisi-scrubber.webp"
 readingTime: "5 menit"
 ---
 
+## Jawaban Singkat
+
+Sistem pengendalian emisi (*Air Pollution Control System / APCS*) pada mesin incinerator menggabungkan *cyclone separator*, *wet scrubber* multi-stage, dan cerobong berstandar tinggi untuk menangkap abu terbang (*fly ash*) serta menetralkan gas asam (HCl, SO2). Kombinasi ini memastikan operasi pembakaran bebas asap pekat dan lolos uji emisi isokinetik KLHK.
+
+| Komponen APCS | Mekanisme Kerja | Polutan yang Ditangani |
+| --- | --- | --- |
+| Cyclone Separator | Gaya sentrifugal memisahkan partikel kasar | Debu kasar & *fly ash* |
+| Wet Scrubber Tower | Semprotan air/larutan alkali bertekanan | Gas asam (HCl, SO2) & partikulat halus |
+| Demister & Cerobong | Mengurangi uap air & dispersi gas aman | Kabut air & penyesuaian titik sampling KLHK |
+
 ## Mengapa Pengendalian Emisi Begitu Krusial?
 
 Dalam rekayasa mesin incinerator modern, ruang bakar hanyalah separuh dari keseluruhan sistem. Separuh lainnya yang tidak kalah penting adalah **Sistem Pengendalian Pencemaran Udara (*Air Pollution Control System / APCS*)**.

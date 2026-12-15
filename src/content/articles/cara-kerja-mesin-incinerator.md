@@ -1,5 +1,5 @@
 ---
-title: "Jual & Pabrik Mesin Incinerator dan Bagaimana Prinsip Kerjanya?"
+title: "Jual & Pabrik Mesin Incinerator Dual Chamber: Prinsip Kerja & Spesifikasi"
 description: "Mengenal teknologi pengolahan sampah termal berbasis dua ruang bakar (dual chamber) untuk reduksi volume sampah padat secara higienis dan terkontrol."
 publishDate: "2026-11-01"
 category: "Teknologi Termal"
@@ -16,6 +16,16 @@ author: "Tim Teknis AtasiLimbah"
 heroImage: "/images/articles/cara-kerja-incinerator.webp"
 readingTime: "5 menit"
 ---
+
+## Jawaban Singkat
+
+Mesin incinerator dual chamber bekerja melalui dua tahap pembakaran terkontrol: ruang bakar primer (800°C–950°C) untuk mengonversi sampah padat menjadi abu steril dan gas volatil, dilanjutkan ruang bakar sekunder (1.000°C–1.150°C, waktu tinggal ≥1,5–2 detik) untuk mengoksidasi asap hingga bening. Volume sampah menyusut 90–95% dengan dukungan wet scrubber sesuai standar emisi KLHK.
+
+| Tahap Proses | Rentang Suhu | Fungsi Utama | Hasil Akhir |
+| --- | --- | --- | --- |
+| Primary Chamber | 800°C – 950°C | Gasifikasi & destruksi sampah padat | Abu steril (*bottom ash*) 5–10% volume awal |
+| Secondary Chamber | 1.000°C – 1.150°C | Oksidasi tuntas asap & gas organik | Gas buang bebas jelaga hitam |
+| Wet Scrubber & Cyclone | Pendinginan & filtrasi | Tangkap *fly ash* & netralkan gas asam | Emisi cerobong bening standar KLHK |
 
 ## Pengertian Mesin Incinerator
 
