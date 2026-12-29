@@ -34,8 +34,9 @@ const sortedProducts = allProducts.sort((a, b) => (a.data.orderPriority || 99) -
     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
       {sortedProducts.map((p) => {
         const d = p.data;
-        const formattedPrice = d.price
-          ? `Rp ${Number(d.price).toLocaleString('id-ID')}`
+        const numericPrice = d.price ? Number(String(d.price).replace(/\D/g, '')) : 0;
+        const formattedPrice = numericPrice > 0
+          ? `Rp ${numericPrice.toLocaleString('id-ID')}`
           : 'Hubungi Penjualan';
 
         return (

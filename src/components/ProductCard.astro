@@ -8,8 +8,9 @@ export interface Props {
 const { product } = Astro.props;
 const data = product.data;
 
-const formattedPrice = data.price
-  ? `Rp ${Number(data.price).toLocaleString('id-ID')},-`
+const numericPrice = data.price ? Number(String(data.price).replace(/\D/g, '')) : 0;
+const formattedPrice = numericPrice > 0
+  ? `Rp ${numericPrice.toLocaleString('id-ID')},-`
   : 'Hubungi Tim Penjualan';
 ---
 

@@ -28,8 +28,9 @@ export interface Props {
 
 const { specs } = Astro.props;
 
-const formattedPrice = specs.price
-  ? `Rp ${Number(specs.price).toLocaleString('id-ID')},- (Harga Resmi Pabrik)`
+const numericPrice = specs.price ? Number(String(specs.price).replace(/\D/g, '')) : 0;
+const formattedPrice = numericPrice > 0
+  ? `Rp ${numericPrice.toLocaleString('id-ID')},- (Harga Resmi Pabrik)`
   : 'Surat Penawaran Resmi (Hubungi Tim Engineering)';
 
 const rows = [

@@ -20,6 +20,9 @@ interface Props {
 const { product } = Astro.props;
 const data = product.data;
 const { Content } = await render(product);
+const allProducts = await getCollection('products');
+const relatedProducts = allProducts.filter((p) => p.id !== product.id).slice(0, 6);
+const relatedArticles = (await getCollection('articles')).slice(0, 4);
 
 const pageTitle = data.title.includes('Spesifikasi')
   ? `${data.title} - AtasiLimbah`
@@ -29,8 +32,9 @@ const pageDescription = data.description;
 const waText = encodeURIComponent(`Halo Tim AtasiLimbah, saya ingin meminta penawaran dan spesifikasi detail untuk model ${data.title} (${data.modelCode}).`);
 const waUrl = `https://wa.me/${COMPANY_INFO.contact.whatsappNumber}?text=${waText}`;
 
-const formattedPrice = data.price
-  ? `Rp ${Number(data.price).toLocaleString('id-ID')},-`
+const numericPrice = data.price ? Number(String(data.price).replace(/\D/g, '')) : 0;
+const formattedPrice = numericPrice > 0
+  ? `Rp ${numericPrice.toLocaleString('id-ID')},-`
   : 'Hubungi Tim Penjualan';
 
 const productSchema = {
@@ -49,7 +53,7 @@ const productSchema = {
   offers: {
     '@type': 'Offer',
     priceCurrency: 'IDR',
-    price: data.price || '0',
+    price: numericPrice > 0 ? String(numericPrice) : '0',
     availability: 'https://schema.org/InStock',
     seller: {
       '@type': 'Organization',
@@ -57,9 +61,38 @@ const productSchema = {
     },
   },
 };
+const productFaqs = [
+  {
+    question: `Berapa kapasitas kerja dan suhu operasi model ${data.modelCode}?`,
+    answer: `Model ${data.title} memiliki kapasitas desain ${data.nominalCapacity} dengan suhu ruang bakar ${data.operatingTemp || '800°C - 1.000°C'} dan kebutuhan daya listrik ${data.electricPower.split(',')[0]}.`,
+  },
+  {
+    question: `Apakah model ${data.modelCode} dapat disesuaikan dengan kondisi site proyek?`,
+    answer: `Bisa. Tim engineering AtasiLimbah dapat menyesuaikan tinggi cerobong, sistem kontrol emisi (${data.emissionControl.split('&')[0]}), arah pembuangan abu, atau pengumpan sesuai layout fasilitas Anda.`,
+  },
+  {
+    question: `Apakah tersedia pengiriman dan dukungan instalasi ke luar Jawa?`,
+    answer: `Ya. Unit difabrikasi di workshop resmi kami dan siap dikirim ke seluruh Indonesia melalui ekspedisi darat maupun kargo laut, lengkap panduan instalasi dan commissioning sesuai kesepakatan SPH.`,
+  },
+  {
+    question: `Data apa yang perlu disiapkan untuk meminta Surat Penawaran Harga (SPH)?`,
+    answer: `Siapkan jenis limbah (domestik, industri, medis/B3, atau biomassa), estimasi volume per hari (kg/jam atau ton/hari), kadar air rata-rata, lokasi proyek, dan kebutuhan dokumen perizinan.`,
+  },
+];
+
+const faqSchema = {
+  '@type': 'FAQPage',
+  mainEntity: productFaqs.map((f) => ({
+    '@type': 'Question',
+    name: f.question,
+    acceptedAnswer: { '@type': 'Answer', text: f.answer },
+  })),
+};
+
+const pageSchemas = [productSchema, faqSchema];
 ---
 
-<BaseLayout title={pageTitle} description={pageDescription} jsonLd={productSchema}>
+<BaseLayout title={pageTitle} description={pageDescription} jsonLd={pageSchemas}>
   <!-- Breadcrumb & Header -->
   <section class="bg-slate-50 py-10 lg:py-14 border-b border-slate-200">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -170,6 +203,66 @@ const productSchema = {
             <ProductSpecTable specs={data} />
           </div>
 
+          <!-- Workflow & Preparation Checklist -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="p-6 bg-slate-50 rounded-2xl border border-slate-200 space-y-3">
+              <h2 class="text-lg font-bold text-slate-950">Tahapan Pengadaan &amp; Fabrikasi</h2>
+              <ol class="space-y-2.5 text-xs sm:text-sm text-slate-700 list-decimal pl-4">
+                <li>Konsultasi jenis limbah, kapasitas harian, dan lokasi pemasangan site.</li>
+                <li>Penerbitan Surat Penawaran Harga (SPH) resmi berikut spesifikasi &amp; jadwal fabrikasi.</li>
+                <li>Proses fabrikasi workshop, kontrol mutu refraktori, dan inspeksi pra-kirim.</li>
+                <li>Pengiriman unit ke lokasi proyek dan pendampingan uji operasi sesuai kontrak.</li>
+              </ol>
+            </div>
+            <div class="p-6 bg-slate-50 rounded-2xl border border-slate-200 space-y-3">
+              <h2 class="text-lg font-bold text-slate-950">Data Proyek untuk Estimasi SPH</h2>
+              <ul class="space-y-2 text-xs sm:text-sm text-slate-700">
+                <li class="flex items-start gap-2"><span class="text-orange-600 font-bold">✓</span><span>Jenis sampah/limbah &amp; perkiraan kadar air.</span></li>
+                <li class="flex items-start gap-2"><span class="text-orange-600 font-bold">✓</span><span>Target kapasitas olah per jam atau per hari.</span></li>
+                <li class="flex items-start gap-2"><span class="text-orange-600 font-bold">✓</span><span>Kota/site pemasangan dan ketersediaan daya listrik.</span></li>
+                <li class="flex items-start gap-2"><span class="text-orange-600 font-bold">✓</span><span>Kebutuhan aksesoris (wet scrubber, cyclone, cerobong).</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Model FAQ -->
+          <div class="space-y-3">
+            <h2 class="text-2xl font-bold text-slate-950">Pertanyaan Umum {data.modelCode}</h2>
+            <div class="divide-y divide-slate-200 border border-slate-200 rounded-2xl bg-white overflow-hidden">
+              {productFaqs.map((faq) => (
+                <details class="group p-5">
+                  <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-bold text-sm text-slate-900">
+                    <span>{faq.question}</span>
+                    <span class="text-slate-400 transition-transform group-open:rotate-45">+</span>
+                  </summary>
+                  <p class="mt-2.5 text-xs sm:text-sm text-slate-600 leading-relaxed">{faq.answer}</p>
+                </details>
+              ))}
+            </div>
+          </div>
+
+          <!-- Related Products Grid -->
+          {relatedProducts.length > 0 && (
+            <div class="space-y-4">
+              <div class="flex flex-wrap items-end justify-between gap-2">
+                <h2 class="text-xl font-bold text-slate-950">Model Mesin Lainnya</h2>
+                <a href="/mesin-incinerator/" class="text-xs font-bold text-orange-600 hover:underline">Lihat Semua Model &rarr;</a>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+                {relatedProducts.map((rp) => (
+                  <a
+                    href={`/mesin-incinerator/${rp.id}/`}
+                    class="rounded-xl border border-slate-200 bg-slate-50 p-4 hover:border-orange-500 transition-colors block space-y-1"
+                  >
+                    <span class="text-[11px] font-bold uppercase text-orange-600 font-tech">{rp.data.nominalCapacity}</span>
+                    <h3 class="text-sm font-bold text-slate-950">{rp.data.modelCode}</h3>
+                    <p class="text-xs text-slate-600 line-clamp-2">{rp.data.description}</p>
+                  </a>
+                ))}
+              </div>
+            </div>
+          )}
+
           <!-- Bottom Action Box -->
           <div class="p-6 sm:p-8 bg-slate-50 rounded-2xl border border-slate-200 space-y-4">
             <h3 class="text-lg font-bold text-slate-950">
@@ -234,6 +327,29 @@ const productSchema = {
                 Minta Surat SPH
               </a>
             </div>
+
+            <div class="pt-4 border-t border-slate-200 space-y-2">
+              <h4 class="text-xs font-bold uppercase tracking-wider text-slate-900">Solusi &amp; Referensi</h4>
+              <ul class="space-y-1.5 text-xs">
+                <li><a href="/solusi-sampah-industri/" class="text-slate-700 hover:text-orange-600 hover:underline">Solusi Sampah Industri</a></li>
+                <li><a href="/solusi-sampah-institusi/" class="text-slate-700 hover:text-orange-600 hover:underline">Solusi Limbah Institusi / RS</a></li>
+                <li><a href="/solusi-sampah-komersial/" class="text-slate-700 hover:text-orange-600 hover:underline">Solusi Sampah Komersial</a></li>
+                <li><a href="/teknologi-incinerator/" class="text-slate-700 hover:text-orange-600 hover:underline">Teknologi &amp; Kendali Emisi</a></li>
+                <li><a href="/proses-produksi/" class="text-slate-700 hover:text-orange-600 hover:underline">Proses Produksi Workshop</a></li>
+                <li><a href="/proyek/" class="text-slate-700 hover:text-orange-600 hover:underline">Portofolio Proyek</a></li>
+              </ul>
+            </div>
+
+            {relatedArticles.length > 0 && (
+              <div class="pt-4 border-t border-slate-200 space-y-2">
+                <h4 class="text-xs font-bold uppercase tracking-wider text-slate-900">Panduan Teknis</h4>
+                <ul class="space-y-1.5 text-xs">
+                  {relatedArticles.map((art) => (
+                    <li><a href={`/artikel/${art.id}/`} class="text-slate-700 hover:text-orange-600 hover:underline">{art.data.title}</a></li>
+                  ))}
+                </ul>
+              </div>
+            )}
           </div>
         </aside>
       </div>
